@@ -1,0 +1,31 @@
+# Prompt Distiller: never commit transcript-derived data or model weights
+data/
+out/
+*.jsonl
+!examples/*.jsonl
+runs/
+checkpoints/
+*.safetensors
+*.bin
+*.pt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.python-version
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Secrets
+.env

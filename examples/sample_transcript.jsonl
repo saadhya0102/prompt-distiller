@@ -1,0 +1,4 @@
+{"role": "user", "message": {"content": [{"type": "text", "text": "<timestamp>Mon, Jan 1</timestamp>\n<user_query>Write a Python function that reverses a string without using slicing.</user_query>"}]}}
+{"role": "assistant", "message": {"content": [{"type": "text", "text": "Here's an approach that builds the result iteratively:\n\n```python\ndef reverse(s: str) -> str:\n    out = []\n    for ch in s:\n        out.insert(0, ch)\n    return \"\".join(out)\n```\n\nIt runs in O(n) time and avoids `s[::-1]`."}]}}
+{"role": "user", "message": {"content": [{"type": "text", "text": "<user_query>Nice. Can you make it a one-liner with reduce instead?</user_query>"}]}}
+{"role": "assistant", "message": {"content": [{"type": "text", "text": "Sure:\n\n```python\nfrom functools import reduce\nreverse = lambda s: reduce(lambda acc, ch: ch + acc, s, \"\")\n```\n\nThis prepends each character to the accumulator, giving the reversed string."}]}}
