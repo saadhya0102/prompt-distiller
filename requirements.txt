@@ -1,6 +1,6 @@
 # Core extraction + dataset building has zero third-party dependencies
 # (pure standard library). The packages below are ONLY needed for the
-# optional local LoRA fine-tuning path (`prompt-distiller train`).
+# optional local LoRA fine-tuning path (`tracetick train`).
 
 # Uncomment to enable local training:
 # torch>=2.2

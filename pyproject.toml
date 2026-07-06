@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "prompt-distiller"
+name = "tracetick"
 version = "0.1.0"
 description = "Turn your Cursor agent transcripts into a fine-tuning dataset and distill them into a small model."
 readme = "README.md"
@@ -22,7 +22,7 @@ train = [
 ]
 
 [project.scripts]
-prompt-distiller = "prompt_distiller.cli:main"
+tracetick = "tracetick.cli:main"
 
 [tool.setuptools.packages.find]
-include = ["prompt_distiller*"]
+include = ["tracetick*"]

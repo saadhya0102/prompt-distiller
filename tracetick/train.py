@@ -4,7 +4,7 @@ Heavy ML dependencies (torch/transformers/peft/trl) are imported lazily so the
 extraction and dataset commands work on a bare Python install. Install the
 training extras first:
 
-    pip install "prompt-distiller[train]"
+    pip install "tracetick[train]"
 """
 
 from __future__ import annotations
@@ -42,7 +42,7 @@ def _require_training_deps():
     except ImportError as exc:  # pragma: no cover - environment dependent
         raise SystemExit(
             "Local training needs extra packages. Install them with:\n"
-            '    pip install "prompt-distiller[train]"\n'
+            '    pip install "tracetick[train]"\n'
             f"(missing: {exc.name})"
         )
 

@@ -1,4 +1,4 @@
-"""Prompt Distiller.
+"""TraceTick.
 
 Extract Cursor agent transcripts, turn them into a fine-tuning dataset, and
 optionally distill them into a small local model via LoRA.

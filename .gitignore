@@ -1,4 +1,4 @@
-# Prompt Distiller: never commit transcript-derived data or model weights
+# TraceTick: never commit transcript-derived data or model weights
 data/
 out/
 *.jsonl

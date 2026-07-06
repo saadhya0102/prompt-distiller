@@ -1,4 +1,4 @@
-"""Command-line interface for Prompt Distiller."""
+"""Command-line interface for TraceTick."""
 
 from __future__ import annotations
 
@@ -92,7 +92,7 @@ def cmd_build(args: argparse.Namespace) -> int:
 
     print(
         "\nNext:\n"
-        f"  Local LoRA:  prompt-distiller train --train-file {train_path}\n"
+        f"  Local LoRA:  tracetick train --train-file {train_path}\n"
         f"  OpenAI:      openai api fine_tuning.jobs.create -t {train_path} -m gpt-4o-mini-2024-07-18"
     )
     return 0
@@ -138,7 +138,7 @@ def cmd_train(args: argparse.Namespace) -> int:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="prompt-distiller",
+        prog="tracetick",
         description="Distill your Cursor agent transcripts into a fine-tuning dataset and a small model.",
     )
     parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")

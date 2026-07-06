@@ -1,4 +1,4 @@
-# Prompt Distiller
+# TraceTick
 
 - **Mines your own Cursor agent transcripts** and turns them into a clean, chat-format fine-tuning dataset (system + user + assistant turns), stripping out the timestamps, reminders, and attachments Cursor injects around your real prompts.
 - **Distills that dataset into a small model** with a one-command local LoRA fine-tune (or exports the exact same JSONL for OpenAI fine-tuning), so the model learns your conventions, style, and the answers that have worked for you before.
@@ -34,16 +34,16 @@ Requires Python 3.9+.
 
 ```bash
 # 1. Build a dataset from every Cursor transcript on this machine
-prompt-distiller build --out data
+tracetick build --out data
 
 # ...or point it at a specific folder / file (e.g. the bundled sample)
-prompt-distiller build --transcripts-dir examples --out data --mode pairs
+tracetick build --transcripts-dir examples --out data --mode pairs
 
 # 2. Inspect what you got
-prompt-distiller stats data/train.jsonl
+tracetick stats data/train.jsonl
 
 # 3a. Fine-tune a small model locally with LoRA
-prompt-distiller train --train-file data/train.jsonl --val-file data/val.jsonl
+tracetick train --train-file data/train.jsonl --val-file data/val.jsonl
 
 # 3b. ...or fine-tune with OpenAI using the same file
 openai api fine_tuning.jobs.create -t data/train.jsonl -m gpt-4o-mini-2024-07-18
